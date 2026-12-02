@@ -1,5 +1,5 @@
-<<<<<<< HEAD
+linha 1
+#linha 2 corrigida manualmente
 linha 2 - branch funcionalidade1
-=======
-linha 2 - branch funcionalidade2
->>>>>>> funcionalidade2
+linha 3 - branch funcionalidade2 # corrigida após o conflito de merge 
+
