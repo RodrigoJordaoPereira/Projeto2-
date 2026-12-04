@@ -3,3 +3,4 @@ linha 1
 linha 2 - branch funcionalidade1
 linha 3 - branch funcionalidade2 # corrigida após o conflito de merge 
 
+Nova alteração na branch novabranch
